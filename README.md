@@ -1,4 +1,4 @@
-DS3 BINGO MOD - VERSION 0.1.1
+DS3 BINGO MOD 
 
 HOW TO PLAY
 1. Extract the entire ZIP to a folder.
