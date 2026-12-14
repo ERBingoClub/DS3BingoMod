@@ -11,6 +11,10 @@ Requires Dark Souls III 1.15.2.0 with both DLCs on Windows and .NET Framework
 4.8 (included with current Windows 10/11). If DS3 is not detected, click Game location and select
 DarkSoulsIII.exe. Keep every included file in its original folder.
 
+CHANGES IN 0.1.2
+Lowered chances of Vanilla weapon randomizations.
+Boss Weapons can no longer show up in starting classes.
+
 
 ADDED IN 0.1.1:
 Added an external ClassDescriptions.exe that reads each seed when launched and changes the description of all classes;
